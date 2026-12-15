@@ -21,3 +21,4 @@ View.lua
 Photo.lua
 AFK.lua
 Settings.lua
+VersionCheck.lua
